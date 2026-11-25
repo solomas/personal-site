@@ -13,6 +13,14 @@ export interface TrainingModule {
   certificate?: string;
 }
 
+export interface TrainingProject {
+  title: string;
+  /* Address where the project can be seen or played. */
+  url: string;
+  /* Short description, shown after the title. Starts in lower case. */
+  description: string;
+}
+
 export interface TrainingItem {
   title: string;
   organisation: string;
@@ -25,9 +33,24 @@ export interface TrainingItem {
   certificate?: string;
   /* Modules, for a course taken in parts, each with its own certificate. */
   modules?: TrainingModule[];
+  /* A project made for the course, shown after the certificate link. */
+  project?: TrainingProject;
 }
 
 export const training: TrainingItem[] = [
+  {
+    title: "Code in Place X",
+    organisation: "Stanford University",
+    year: 2026,
+    date: "2026-11-20",
+    kind: "Certificate of completion, non-credit, held online 12 October to 20 November 2026",
+    certificate: "/certificates/code-in-place-x-2026.pdf",
+    project: {
+      title: "Professor Hmmmm",
+      url: "https://codeinplace.stanford.edu/cipx/share/YGcwbiuS1HfWq4O5YqRX",
+      description: "a small text adventure in Python set in the Department of Very Uncertain Science",
+    },
+  },
   {
     title: "Climate and Health Medicine: A Clinical Training Program for Healthcare Educators",
     organisation: "Global Consortium on Climate and Health Education and European Network on Climate and Health Education",
