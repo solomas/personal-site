@@ -21,8 +21,8 @@ The list "What each case is coded on" on /research/after-the-commitment/ comes f
 
 ## Open items
 
-**Code in Place X on /about/** (built 2026-11-25a on branch `code-in-place`, not yet pushed)
-Certificate and a link to the final project Professor Hmmmm in the Training block, through a new optional `project` field in `src/data/training.ts`. Built in fb54dac. Waiting for a push from the Mac, the preview and Tomás's approval.
+**Code in Place X on /about/** (built 2026-11-25a on branch `code-in-place`, merged into `main` 2026-11-25, done)
+Certificate and a link to the final project Professor Hmmmm in the Training block, through a new optional `project` field in `src/data/training.ts`. Built in fb54dac. Tomás approved the preview. `git revert -m 1` on the merge commit undoes it in one step. Live since 2026-11-25.
 
 **October site review** (built 2026-10-14a, 2026-10-14b and 2026-10-14c on branch `site-review-oktober`, merged into `main` 2026-10-14 at 116f87d, done)
 Training block on /about/ from `src/data/training.ts`, with links to the certificate PDFs in `public/certificates/` since 4bc225e, menu order, the deck panel off /research/ (`DeckPanel.astro` unused), the thesis panel space, the ETT summary, the contact page and `lang` on the deck. Built in 10ab6d4 to abe4f7a. Session b (07a575f to 39a7253) took the line under the home hero away again and made it the work page intro, and removed "in Dutch or English" from the contact line. Session c (b89f11a, c562f94) replaced the progress grid on the overview with the five dimensions and took "in Dutch or English" out of the contact description too. `git revert -m 1 116f87d` undoes the merge in one step. Live since 2026-10-14.
